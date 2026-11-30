@@ -495,5 +495,22 @@
     "opened_at": "2026-11-30 02:03 UTC",
     "opened_ts": 1796004201.628765
   },
-  "_news_sent_with_events_2026-11-30": "07:02 UTC"
+  "_news_sent_with_events_2026-11-30": "07:02 UTC",
+  "USD_CHF_2026-11-30_23:02": {
+    "pair": "USD_CHF",
+    "strategy": "FXALEXG",
+    "trade_key": "USD_CHF_2026-11-30_23:02",
+    "direction": "BUY",
+    "entry": 0.84151,
+    "sl": 0.83596,
+    "tp1": 0.84706,
+    "tp2": 0.85261,
+    "tp3": 0.85816,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": 0.84312,
+    "aoi_bottom": 0.83768,
+    "opened_at": "2026-11-30 23:02 UTC",
+    "opened_ts": 1796079774.056703
+  }
 }
