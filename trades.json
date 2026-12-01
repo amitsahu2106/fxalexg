@@ -1,5 +1,5 @@
 {
-  "_ict_last_alert": 1796119386.3384178,
+  "_ict_last_alert": 1796130212.1696181,
   "_news_sent_2026-05-29": "07:00 UTC",
   "_news_sent_2026-05-30": "07:00 UTC",
   "_news_sent_2026-05-31": "07:00 UTC",
@@ -307,23 +307,6 @@
     "aoi_bottom": null,
     "opened_at": "2026-11-27 11:03 UTC",
     "opened_ts": 1795777383.622163
-  },
-  "AP15R_AUD_USD_2026-11-27_14:03": {
-    "pair": "AUD_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_AUD_USD_2026-11-27_14:03",
-    "direction": "SELL",
-    "entry": 0.66604,
-    "sl": 0.66917,
-    "tp1": 0.66135,
-    "tp2": 0.65822,
-    "tp3": 0.65509,
-    "tp1_hit": true,
-    "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-11-27 14:03 UTC",
-    "opened_ts": 1795788206.177044
   },
   "AP15R_NZD_USD_2026-11-27_15:03": {
     "pair": "NZD_USD",
