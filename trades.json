@@ -325,23 +325,6 @@
     "opened_at": "2026-11-30 02:03 UTC",
     "opened_ts": 1796004199.175674
   },
-  "AP15R_USD_CAD_2026-11-30_02:03": {
-    "pair": "USD_CAD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_USD_CAD_2026-11-30_02:03",
-    "direction": "BUY",
-    "entry": 1.42749,
-    "sl": 1.42197,
-    "tp1": 1.43577,
-    "tp2": 1.44129,
-    "tp3": 1.44681,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-11-30 02:03 UTC",
-    "opened_ts": 1796004201.628765
-  },
   "_news_sent_with_events_2026-11-30": "07:02 UTC",
   "USD_CHF_2026-11-30_23:02": {
     "pair": "USD_CHF",
