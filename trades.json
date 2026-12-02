@@ -1,5 +1,5 @@
 {
-  "_ict_last_alert": 1796216586.195672,
+  "_ict_last_alert": 1796223819.6829126,
   "_news_sent_2026-05-29": "07:00 UTC",
   "_news_sent_2026-05-30": "07:00 UTC",
   "_news_sent_2026-05-31": "07:00 UTC",
@@ -480,23 +480,6 @@
     "opened_at": "2026-12-01 18:03 UTC",
     "opened_ts": 1796148193.304216
   },
-  "AP15R_USD_CAD_2026-12-01_18:03": {
-    "pair": "USD_CAD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_USD_CAD_2026-12-01_18:03",
-    "direction": "BUY",
-    "entry": 1.42766,
-    "sl": 1.42339,
-    "tp1": 1.43406,
-    "tp2": 1.43833,
-    "tp3": 1.4426,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-01 18:03 UTC",
-    "opened_ts": 1796148197.772038
-  },
   "_news_sent_with_events_2026-12-02": "07:02 UTC",
   "AP15R_EUR_USD_2026-12-02_14:03": {
     "pair": "EUR_USD",
@@ -514,5 +497,22 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-02 14:03 UTC",
     "opened_ts": 1796220209.43811
+  },
+  "USD_CAD_2026-12-02_15:03": {
+    "pair": "USD_CAD",
+    "strategy": "FXALEXG",
+    "trade_key": "USD_CAD_2026-12-02_15:03",
+    "direction": "SELL",
+    "entry": 1.42236,
+    "sl": 1.42532,
+    "tp1": 1.4194,
+    "tp2": 1.4117,
+    "tp3": 1.411,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": 1.42334,
+    "aoi_bottom": 1.41816,
+    "opened_at": "2026-12-02 15:03 UTC",
+    "opened_ts": 1796223807.784517
   }
 }
