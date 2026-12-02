@@ -115,23 +115,6 @@
     "opened_at": "2026-11-11 18:03 UTC",
     "opened_ts": 1794420201.33446
   },
-  "AP15R_EUR_USD_2026-11-12_18:03": {
-    "pair": "EUR_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_EUR_USD_2026-11-12_18:03",
-    "direction": "SELL",
-    "entry": 1.10473,
-    "sl": 1.11058,
-    "tp1": 1.09596,
-    "tp2": 1.09011,
-    "tp3": 1.08426,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-11-12 18:03 UTC",
-    "opened_ts": 1794506599.685383
-  },
   "_news_sent_with_events_2026-11-13": "07:02 UTC",
   "_news_sent_with_events_2026-11-16": "07:02 UTC",
   "_news_sent_with_events_2026-11-17": "07:02 UTC",
@@ -206,23 +189,6 @@
   },
   "_news_sent_with_events_2026-11-24": "07:02 UTC",
   "_news_sent_with_events_2026-11-25": "07:02 UTC",
-  "AP15R_EUR_USD_2026-11-26_02:03": {
-    "pair": "EUR_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_EUR_USD_2026-11-26_02:03",
-    "direction": "SELL",
-    "entry": 1.09662,
-    "sl": 1.10015,
-    "tp1": 1.09132,
-    "tp2": 1.08779,
-    "tp3": 1.08426,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-11-26 02:03 UTC",
-    "opened_ts": 1795658605.86381
-  },
   "AP15R_GBP_USD_2026-11-26_12:03": {
     "pair": "GBP_USD",
     "strategy": "ALL_PAIRS_15R",
@@ -439,7 +405,7 @@
     "tp2": 0.8496,
     "tp3": 0.85292,
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "aoi_top": null,
     "aoi_bottom": null,
     "opened_at": "2026-12-01 06:03 UTC",
@@ -531,5 +497,22 @@
     "opened_at": "2026-12-01 18:03 UTC",
     "opened_ts": 1796148197.772038
   },
-  "_news_sent_with_events_2026-12-02": "07:02 UTC"
+  "_news_sent_with_events_2026-12-02": "07:02 UTC",
+  "AP15R_EUR_USD_2026-12-02_14:03": {
+    "pair": "EUR_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_EUR_USD_2026-12-02_14:03",
+    "direction": "SELL",
+    "entry": 1.08448,
+    "sl": 1.08784,
+    "tp1": 1.07943,
+    "tp2": 1.07607,
+    "tp3": 1.07271,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-02 14:03 UTC",
+    "opened_ts": 1796220209.43811
+  }
 }
