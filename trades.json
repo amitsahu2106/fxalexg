@@ -497,5 +497,22 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-03 00:03 UTC",
     "opened_ts": 1796256190.646434
+  },
+  "AP15R_USD_JPY_2026-12-03_23:03": {
+    "pair": "USD_JPY",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_USD_JPY_2026-12-03_23:03",
+    "direction": "BUY",
+    "entry": 160.9,
+    "sl": 160.157,
+    "tp1": 162.0145,
+    "tp2": 162.7575,
+    "tp3": 163.5005,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-03 23:03 UTC",
+    "opened_ts": 1796338984.01058
   }
 }
