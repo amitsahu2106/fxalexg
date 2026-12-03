@@ -284,7 +284,7 @@
     "tp1": 1.29804,
     "tp2": 1.29174,
     "tp3": 1.28544,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "aoi_top": null,
     "aoi_bottom": null,
