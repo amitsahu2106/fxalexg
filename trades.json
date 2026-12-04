@@ -379,23 +379,6 @@
     "opened_at": "2026-12-02 14:03 UTC",
     "opened_ts": 1796220209.43811
   },
-  "AP15R_GBP_USD_2026-12-02_17:03": {
-    "pair": "GBP_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_GBP_USD_2026-12-02_17:03",
-    "direction": "SELL",
-    "entry": 1.3004,
-    "sl": 1.3039,
-    "tp1": 1.29515,
-    "tp2": 1.29165,
-    "tp3": 1.28815,
-    "tp1_hit": true,
-    "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-02 17:03 UTC",
-    "opened_ts": 1796230992.953951
-  },
   "AP15R_USD_CHF_2026-12-02_17:03": {
     "pair": "USD_CHF",
     "strategy": "ALL_PAIRS_15R",
