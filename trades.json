@@ -102,23 +102,6 @@
   "_news_sent_with_events_2026-11-16": "07:02 UTC",
   "_news_sent_with_events_2026-11-17": "07:02 UTC",
   "_news_sent_with_events_2026-11-18": "07:02 UTC",
-  "GBP_USD_2026-11-19_13:02": {
-    "pair": "GBP_USD",
-    "strategy": "FXALEXG",
-    "trade_key": "GBP_USD_2026-11-19_13:02",
-    "direction": "SELL",
-    "entry": 1.31589,
-    "sl": 1.32349,
-    "tp1": 1.30829,
-    "tp2": 1.30069,
-    "tp3": 1.29309,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "aoi_top": 1.32156,
-    "aoi_bottom": 1.31634,
-    "opened_at": "2026-11-19 13:02 UTC",
-    "opened_ts": 1795093366.484859
-  },
   "AP15R_NZD_USD_2026-11-20_19:03": {
     "pair": "NZD_USD",
     "strategy": "ALL_PAIRS_15R",
@@ -239,23 +222,6 @@
     "aoi_bottom": null,
     "opened_at": "2026-11-30 02:03 UTC",
     "opened_ts": 1796004193.173042
-  },
-  "AP15R_USD_CHF_2026-11-30_02:03": {
-    "pair": "USD_CHF",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_USD_CHF_2026-11-30_02:03",
-    "direction": "BUY",
-    "entry": 0.8376,
-    "sl": 0.83306,
-    "tp1": 0.84441,
-    "tp2": 0.84895,
-    "tp3": 0.85349,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-11-30 02:03 UTC",
-    "opened_ts": 1796004197.527343
   },
   "AP15R_NZD_USD_2026-11-30_02:03": {
     "pair": "NZD_USD",
@@ -491,7 +457,7 @@
     "tp1": 0.65733,
     "tp2": 0.65459,
     "tp3": 0.65185,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "aoi_top": null,
     "aoi_bottom": null,
@@ -515,5 +481,22 @@
     "aoi_bottom": 0.65447,
     "opened_at": "2026-12-04 08:02 UTC",
     "opened_ts": 1796371375.073312
+  },
+  "AP15R_AUD_USD_2026-12-04_09:03": {
+    "pair": "AUD_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_AUD_USD_2026-12-04_09:03",
+    "direction": "SELL",
+    "entry": 0.65761,
+    "sl": 0.66333,
+    "tp1": 0.64903,
+    "tp2": 0.64331,
+    "tp3": 0.63759,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-04 09:03 UTC",
+    "opened_ts": 1796375003.518091
   }
 }
