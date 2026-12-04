@@ -147,7 +147,7 @@
     "tp2": 0.53862,
     "tp3": 0.53494,
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "aoi_top": null,
     "aoi_bottom": null,
     "opened_at": "2026-11-20 19:03 UTC",
@@ -284,7 +284,7 @@
     "tp1": 0.53851,
     "tp2": 0.53401,
     "tp3": 0.52953,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "aoi_top": null,
     "aoi_bottom": null,
@@ -497,5 +497,22 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-03 23:03 UTC",
     "opened_ts": 1796338984.01058
+  },
+  "AP15R_AUD_USD_2026-12-04_01:03": {
+    "pair": "AUD_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_AUD_USD_2026-12-04_01:03",
+    "direction": "SELL",
+    "entry": 0.66144,
+    "sl": 0.66418,
+    "tp1": 0.65733,
+    "tp2": 0.65459,
+    "tp3": 0.65185,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-04 01:03 UTC",
+    "opened_ts": 1796346221.61995
   }
 }
