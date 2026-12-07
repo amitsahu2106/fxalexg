@@ -448,23 +448,6 @@
     "opened_at": "2026-12-04 09:03 UTC",
     "opened_ts": 1796375003.518091
   },
-  "AP15R_NZD_USD_2026-12-04_10:03": {
-    "pair": "NZD_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_NZD_USD_2026-12-04_10:03",
-    "direction": "SELL",
-    "entry": 0.5366,
-    "sl": 0.54043,
-    "tp1": 0.53085,
-    "tp2": 0.52702,
-    "tp3": 0.52319,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-04 10:03 UTC",
-    "opened_ts": 1796378606.831204
-  },
   "USD_CAD_2026-12-04_14:03": {
     "pair": "USD_CAD",
     "strategy": "FXALEXG",
@@ -499,22 +482,22 @@
     "opened_at": "2026-12-06 23:03 UTC",
     "opened_ts": 1796598224.62244
   },
-  "AP15R_USD_JPY_2026-12-07_03:03": {
+  "_news_sent_with_events_2026-12-07": "07:02 UTC",
+  "USD_JPY_2026-12-07_11:03": {
     "pair": "USD_JPY",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_USD_JPY_2026-12-07_03:03",
-    "direction": "BUY",
-    "entry": 160.972,
-    "sl": 160.344,
-    "tp1": 161.914,
-    "tp2": 162.542,
-    "tp3": 163.17,
+    "strategy": "FXALEXG",
+    "trade_key": "USD_JPY_2026-12-07_11:03",
+    "direction": "SELL",
+    "entry": 160.31,
+    "sl": 160.54021,
+    "tp1": 160.07979,
+    "tp2": 159.693,
+    "tp3": 159.518,
     "tp1_hit": false,
     "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-07 03:03 UTC",
-    "opened_ts": 1796612632.908555
-  },
-  "_news_sent_with_events_2026-12-07": "07:02 UTC"
+    "aoi_top": 160.315,
+    "aoi_bottom": 159.716,
+    "opened_at": "2026-12-07 11:03 UTC",
+    "opened_ts": 1796641383.896475
+  }
 }
