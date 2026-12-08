@@ -431,23 +431,6 @@
     "opened_at": "2026-12-04 09:03 UTC",
     "opened_ts": 1796375003.518091
   },
-  "USD_CAD_2026-12-04_14:03": {
-    "pair": "USD_CAD",
-    "strategy": "FXALEXG",
-    "trade_key": "USD_CAD_2026-12-04_14:03",
-    "direction": "SELL",
-    "entry": 1.41998,
-    "sl": 1.42613,
-    "tp1": 1.41383,
-    "tp2": 1.4117,
-    "tp3": 1.411,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": 1.42334,
-    "aoi_bottom": 1.41816,
-    "opened_at": "2026-12-04 14:03 UTC",
-    "opened_ts": 1796393017.583391
-  },
   "AP15R_AUD_USD_2026-12-06_23:03": {
     "pair": "AUD_USD",
     "strategy": "ALL_PAIRS_15R",
