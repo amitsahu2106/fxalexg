@@ -449,23 +449,6 @@
     "opened_ts": 1796598224.62244
   },
   "_news_sent_with_events_2026-12-07": "07:02 UTC",
-  "USD_JPY_2026-12-07_11:03": {
-    "pair": "USD_JPY",
-    "strategy": "FXALEXG",
-    "trade_key": "USD_JPY_2026-12-07_11:03",
-    "direction": "SELL",
-    "entry": 160.31,
-    "sl": 160.54021,
-    "tp1": 160.07979,
-    "tp2": 159.693,
-    "tp3": 159.518,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": 160.315,
-    "aoi_bottom": 159.716,
-    "opened_at": "2026-12-07 11:03 UTC",
-    "opened_ts": 1796641383.896475
-  },
   "AP15R_GBP_USD_2026-12-07_13:03": {
     "pair": "GBP_USD",
     "strategy": "ALL_PAIRS_15R",
