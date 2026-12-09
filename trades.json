@@ -258,23 +258,6 @@
     "opened_at": "2026-11-30 23:02 UTC",
     "opened_ts": 1796079774.056703
   },
-  "AP15R_EUR_USD_2026-12-01_05:03": {
-    "pair": "EUR_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_EUR_USD_2026-12-01_05:03",
-    "direction": "SELL",
-    "entry": 1.08909,
-    "sl": 1.09284,
-    "tp1": 1.08346,
-    "tp2": 1.07971,
-    "tp3": 1.07596,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-01 05:03 UTC",
-    "opened_ts": 1796101381.616362
-  },
   "_news_sent_with_events_2026-12-01": "07:02 UTC",
   "AP15R_USD_JPY_2026-12-01_16:03": {
     "pair": "USD_JPY",
@@ -415,23 +398,6 @@
     "opened_ts": 1796598224.62244
   },
   "_news_sent_with_events_2026-12-07": "07:02 UTC",
-  "USD_CAD_2026-12-08_06:03": {
-    "pair": "USD_CAD",
-    "strategy": "FXALEXG",
-    "trade_key": "USD_CAD_2026-12-08_06:03",
-    "direction": "SELL",
-    "entry": 1.42612,
-    "sl": 1.4298,
-    "tp1": 1.42244,
-    "tp2": 1.4117,
-    "tp3": 1.411,
-    "tp1_hit": true,
-    "tp2_hit": false,
-    "aoi_top": 1.42824,
-    "aoi_bottom": 1.42601,
-    "opened_at": "2026-12-08 06:03 UTC",
-    "opened_ts": 1796709804.659405
-  },
   "AP15R_USD_JPY_2026-12-08_06:03": {
     "pair": "USD_JPY",
     "strategy": "ALL_PAIRS_15R",
@@ -467,23 +433,6 @@
     "opened_at": "2026-12-08 08:03 UTC",
     "opened_ts": 1796717021.983609
   },
-  "AP15R_AUD_USD_2026-12-08_12:03": {
-    "pair": "AUD_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_AUD_USD_2026-12-08_12:03",
-    "direction": "SELL",
-    "entry": 0.65735,
-    "sl": 0.66088,
-    "tp1": 0.65205,
-    "tp2": 0.64852,
-    "tp3": 0.64499,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-08 12:03 UTC",
-    "opened_ts": 1796731431.436884
-  },
   "_news_sent_with_events_2026-12-09": "07:02 UTC",
   "AP15R_USD_JPY_2026-12-09_07:03": {
     "pair": "USD_JPY",
@@ -518,5 +467,22 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-09 09:03 UTC",
     "opened_ts": 1796807006.25876
+  },
+  "USD_CAD_2026-12-09_16:03": {
+    "pair": "USD_CAD",
+    "strategy": "FXALEXG",
+    "trade_key": "USD_CAD_2026-12-09_16:03",
+    "direction": "SELL",
+    "entry": 1.42785,
+    "sl": 1.43066,
+    "tp1": 1.42504,
+    "tp2": 1.42081,
+    "tp3": 1.41816,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": 1.42824,
+    "aoi_bottom": 1.42601,
+    "opened_at": "2026-12-09 16:03 UTC",
+    "opened_ts": 1796832184.621013
   }
 }
