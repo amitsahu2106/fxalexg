@@ -416,22 +416,5 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-09 07:03 UTC",
     "opened_ts": 1796799806.755054
-  },
-  "AP15R_EUR_USD_2026-12-09_09:03": {
-    "pair": "EUR_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_EUR_USD_2026-12-09_09:03",
-    "direction": "SELL",
-    "entry": 1.08661,
-    "sl": 1.08944,
-    "tp1": 1.08237,
-    "tp2": 1.07954,
-    "tp3": 1.07672,
-    "tp1_hit": true,
-    "tp2_hit": false,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-09 09:03 UTC",
-    "opened_ts": 1796807006.25876
   }
 }
