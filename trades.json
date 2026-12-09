@@ -1,5 +1,5 @@
 {
-  "_ict_last_alert": 1796738626.4293187,
+  "_ict_last_alert": 1796803391.2955909,
   "_news_sent_2026-05-29": "07:00 UTC",
   "_news_sent_2026-05-30": "07:00 UTC",
   "_news_sent_2026-05-31": "07:00 UTC",
@@ -536,23 +536,6 @@
     "opened_ts": 1796796187.223606
   },
   "_news_sent_with_events_2026-12-09": "07:02 UTC",
-  "AUD_USD_2026-12-09_07:03": {
-    "pair": "AUD_USD",
-    "strategy": "FXALEXG",
-    "trade_key": "AUD_USD_2026-12-09_07:03",
-    "direction": "SELL",
-    "entry": 0.65787,
-    "sl": 0.65878,
-    "tp1": 0.65696,
-    "tp2": 0.64816,
-    "tp3": 0.64677,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": 0.6576,
-    "aoi_bottom": 0.65447,
-    "opened_at": "2026-12-09 07:03 UTC",
-    "opened_ts": 1796799784.036258
-  },
   "AP15R_USD_JPY_2026-12-09_07:03": {
     "pair": "USD_JPY",
     "strategy": "ALL_PAIRS_15R",
