@@ -417,5 +417,56 @@
     "opened_at": "2026-12-09 07:03 UTC",
     "opened_ts": 1796799806.755054
   },
-  "_news_sent_with_events_2026-12-10": "07:02 UTC"
+  "_news_sent_with_events_2026-12-10": "07:02 UTC",
+  "AUD_USD_2026-12-10_08:02": {
+    "pair": "AUD_USD",
+    "strategy": "FXALEXG",
+    "trade_key": "AUD_USD_2026-12-10_08:02",
+    "direction": "SELL",
+    "entry": 0.65756,
+    "sl": 0.65993,
+    "tp1": 0.65519,
+    "tp2": 0.64816,
+    "tp3": 0.64677,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": 0.6576,
+    "aoi_bottom": 0.65447,
+    "opened_at": "2026-12-10 08:02 UTC",
+    "opened_ts": 1796889776.612491
+  },
+  "AP15R_USD_JPY_2026-12-10_08:03": {
+    "pair": "USD_JPY",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_USD_JPY_2026-12-10_08:03",
+    "direction": "BUY",
+    "entry": 161.072,
+    "sl": 160.63046,
+    "tp1": 161.7343,
+    "tp2": 162.17584,
+    "tp3": 162.61738,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-10 08:03 UTC",
+    "opened_ts": 1796889800.978257
+  },
+  "AP15R_AUD_USD_2026-12-10_08:03": {
+    "pair": "AUD_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_AUD_USD_2026-12-10_08:03",
+    "direction": "SELL",
+    "entry": 0.65756,
+    "sl": 0.66152,
+    "tp1": 0.65162,
+    "tp2": 0.64766,
+    "tp3": 0.6437,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-10 08:03 UTC",
+    "opened_ts": 1796889802.944085
+  }
 }
