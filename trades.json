@@ -311,23 +311,6 @@
     "opened_at": "2026-12-02 17:03 UTC",
     "opened_ts": 1796230997.80903
   },
-  "AP15R_AUD_USD_2026-12-04_01:03": {
-    "pair": "AUD_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_AUD_USD_2026-12-04_01:03",
-    "direction": "SELL",
-    "entry": 0.66144,
-    "sl": 0.66418,
-    "tp1": 0.65733,
-    "tp2": 0.65459,
-    "tp3": 0.65185,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-04 01:03 UTC",
-    "opened_ts": 1796346221.61995
-  },
   "_news_sent_with_events_2026-12-04": "07:02 UTC",
   "AP15R_AUD_USD_2026-12-04_09:03": {
     "pair": "AUD_USD",
