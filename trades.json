@@ -468,5 +468,22 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-10 08:03 UTC",
     "opened_ts": 1796889802.944085
+  },
+  "AP15R_USD_CHF_2026-12-10_10:03": {
+    "pair": "USD_CHF",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_USD_CHF_2026-12-10_10:03",
+    "direction": "BUY",
+    "entry": 0.85834,
+    "sl": 0.85082,
+    "tp1": 0.86962,
+    "tp2": 0.87714,
+    "tp3": 0.88466,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-10 10:03 UTC",
+    "opened_ts": 1796897009.93011
   }
 }
