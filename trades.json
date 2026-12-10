@@ -339,7 +339,7 @@
     "tp2": 0.65459,
     "tp3": 0.65185,
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "aoi_top": null,
     "aoi_bottom": null,
     "opened_at": "2026-12-04 01:03 UTC",
@@ -479,7 +479,7 @@
     "tp1": 1.08015,
     "tp2": 1.07618,
     "tp3": 1.07221,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "aoi_top": null,
     "aoi_bottom": null,
@@ -519,5 +519,22 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-10 14:03 UTC",
     "opened_ts": 1796911413.892204
+  },
+  "AP15R_EUR_USD_2026-12-10_15:03": {
+    "pair": "EUR_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_EUR_USD_2026-12-10_15:03",
+    "direction": "SELL",
+    "entry": 1.07978,
+    "sl": 1.09008,
+    "tp1": 1.06433,
+    "tp2": 1.05403,
+    "tp3": 1.04373,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-10 15:03 UTC",
+    "opened_ts": 1796915033.659527
   }
 }
