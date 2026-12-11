@@ -1,5 +1,5 @@
 {
-  "_ict_last_alert": 1796911409.709582,
+  "_ict_last_alert": 1796976195.5240457,
   "_news_sent_2026-05-29": "07:00 UTC",
   "_news_sent_2026-05-30": "07:00 UTC",
   "_news_sent_2026-05-31": "07:00 UTC",
@@ -502,22 +502,5 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-10 21:03 UTC",
     "opened_ts": 1796936593.595626
-  },
-  "AUD_USD_2026-12-11_02:03": {
-    "pair": "AUD_USD",
-    "strategy": "FXALEXG",
-    "trade_key": "AUD_USD_2026-12-11_02:03",
-    "direction": "SELL",
-    "entry": 0.64942,
-    "sl": 0.65172,
-    "tp1": 0.64712,
-    "tp2": 0.64324,
-    "tp3": 0.64029,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "aoi_top": 0.64954,
-    "aoi_bottom": 0.64677,
-    "opened_at": "2026-12-11 02:03 UTC",
-    "opened_ts": 1796954599.223111
   }
 }
