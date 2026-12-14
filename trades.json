@@ -1,5 +1,5 @@
 {
-  "_ict_last_alert": 1796997830.3676512,
+  "_ict_last_alert": 1797242609.4284604,
   "_news_sent_2026-05-29": "07:00 UTC",
   "_news_sent_2026-05-30": "07:00 UTC",
   "_news_sent_2026-05-31": "07:00 UTC",
@@ -307,7 +307,7 @@
     "tp2": 161.88977,
     "tp3": 162.39687,
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "aoi_top": null,
     "aoi_bottom": null,
     "opened_at": "2026-12-08 06:03 UTC",
@@ -622,5 +622,22 @@
     "opened_at": "2026-12-14 06:03 UTC",
     "opened_ts": 1797228207.877795
   },
-  "_news_sent_with_events_2026-12-14": "07:02 UTC"
+  "_news_sent_with_events_2026-12-14": "07:02 UTC",
+  "AP15R_GBP_USD_2026-12-14_10:03": {
+    "pair": "GBP_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_GBP_USD_2026-12-14_10:03",
+    "direction": "SELL",
+    "entry": 1.28886,
+    "sl": 1.2951,
+    "tp1": 1.2795,
+    "tp2": 1.27326,
+    "tp3": 1.26702,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-14 10:03 UTC",
+    "opened_ts": 1797242611.460122
+  }
 }
