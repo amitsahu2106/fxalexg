@@ -606,5 +606,22 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-15 07:03 UTC",
     "opened_ts": 1797318220.791828
+  },
+  "AP15R_NZD_USD_2026-12-15_12:03": {
+    "pair": "NZD_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_NZD_USD_2026-12-15_12:03",
+    "direction": "SELL",
+    "entry": 0.53484,
+    "sl": 0.53729,
+    "tp1": 0.53116,
+    "tp2": 0.52871,
+    "tp3": 0.52626,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-15 12:03 UTC",
+    "opened_ts": 1797336222.778821
   }
 }
