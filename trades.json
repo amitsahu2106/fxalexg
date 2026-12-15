@@ -316,23 +316,6 @@
     "opened_at": "2026-12-10 10:03 UTC",
     "opened_ts": 1796897009.93011
   },
-  "AP15R_EUR_USD_2026-12-10_12:03": {
-    "pair": "EUR_USD",
-    "strategy": "ALL_PAIRS_15R",
-    "trade_key": "AP15R_EUR_USD_2026-12-10_12:03",
-    "direction": "SELL",
-    "entry": 1.08611,
-    "sl": 1.09008,
-    "tp1": 1.08015,
-    "tp2": 1.07618,
-    "tp3": 1.07221,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "aoi_top": null,
-    "aoi_bottom": null,
-    "opened_at": "2026-12-10 12:03 UTC",
-    "opened_ts": 1796904204.06278
-  },
   "AP15R_NZD_USD_2026-12-10_12:03": {
     "pair": "NZD_USD",
     "strategy": "ALL_PAIRS_15R",
@@ -622,5 +605,23 @@
     "aoi_bottom": 0.64029,
     "opened_at": "2026-12-15 02:02 UTC",
     "opened_ts": 1797300177.884095
+  },
+  "_news_sent_with_events_2026-12-15": "07:02 UTC",
+  "AP15R_USD_JPY_2026-12-15_07:03": {
+    "pair": "USD_JPY",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_USD_JPY_2026-12-15_07:03",
+    "direction": "BUY",
+    "entry": 161.898,
+    "sl": 161.52118,
+    "tp1": 162.46323,
+    "tp2": 162.84005,
+    "tp3": 163.21687,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-15 07:03 UTC",
+    "opened_ts": 1797318220.791828
   }
 }
