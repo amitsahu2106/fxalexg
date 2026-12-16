@@ -548,7 +548,7 @@
     "tp1": 0.64139,
     "tp2": 0.6383,
     "tp3": 0.63521,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "aoi_top": 0.64618,
     "aoi_bottom": 0.64029,
@@ -589,5 +589,6 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-15 12:03 UTC",
     "opened_ts": 1797336222.778821
-  }
+  },
+  "_news_sent_with_events_2026-12-16": "07:02 UTC"
 }
