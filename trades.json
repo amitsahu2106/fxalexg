@@ -489,5 +489,39 @@
     "aoi_bottom": null,
     "opened_at": "2026-12-18 10:03 UTC",
     "opened_ts": 1797588193.272751
+  },
+  "AP15R_AUD_USD_2026-12-18_15:03": {
+    "pair": "AUD_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_AUD_USD_2026-12-18_15:03",
+    "direction": "SELL",
+    "entry": 0.64569,
+    "sl": 0.64882,
+    "tp1": 0.64099,
+    "tp2": 0.63786,
+    "tp3": 0.63473,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-18 15:03 UTC",
+    "opened_ts": 1797606206.011039
+  },
+  "AP15R_NZD_USD_2026-12-18_15:03": {
+    "pair": "NZD_USD",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_NZD_USD_2026-12-18_15:03",
+    "direction": "SELL",
+    "entry": 0.53414,
+    "sl": 0.53696,
+    "tp1": 0.52991,
+    "tp2": 0.52709,
+    "tp3": 0.52427,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-18 15:03 UTC",
+    "opened_ts": 1797606209.168135
   }
 }
