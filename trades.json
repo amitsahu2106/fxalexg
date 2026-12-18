@@ -1,5 +1,5 @@
 {
-  "_ict_last_alert": 1797519804.0181653,
+  "_ict_last_alert": 1797588188.6642103,
   "_news_sent_2026-05-29": "07:00 UTC",
   "_news_sent_2026-05-30": "07:00 UTC",
   "_news_sent_2026-05-31": "07:00 UTC",
@@ -472,5 +472,22 @@
     "aoi_bottom": 0.64677,
     "opened_at": "2026-12-18 07:03 UTC",
     "opened_ts": 1797577380.413939
+  },
+  "AP15R_USD_JPY_2026-12-18_10:03": {
+    "pair": "USD_JPY",
+    "strategy": "ALL_PAIRS_15R",
+    "trade_key": "AP15R_USD_JPY_2026-12-18_10:03",
+    "direction": "BUY",
+    "entry": 161.48,
+    "sl": 160.751,
+    "tp1": 162.5735,
+    "tp2": 163.3025,
+    "tp3": 164.0315,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "aoi_top": null,
+    "aoi_bottom": null,
+    "opened_at": "2026-12-18 10:03 UTC",
+    "opened_ts": 1797588193.272751
   }
 }
